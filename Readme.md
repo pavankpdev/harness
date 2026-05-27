@@ -10,7 +10,7 @@ Harness is an experimental agent runtime I’m building to understand how modern
 * session continuity
 * execution flow around LLMs
 
-After heavily using tools like [Cursor](https://cursor.com?utm_source=chatgpt.com), I became more interested in the orchestration layer around the model itself rather than the model alone.
+After heavily using tools like [Cursor](https://cursor.com), I became more interested in the orchestration layer around the model itself rather than the model alone.
 
 The more I explored, the more I realized modern agentic systems are fundamentally runtime and state management problems.
 
